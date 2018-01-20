@@ -1,1 +1,7 @@
-Welcome to the photo wiki!
+### planning 
+### defining 
+### designing
+### building
+### testing
+### deploy
+
